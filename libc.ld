@@ -1,4 +1,4 @@
-__stack_size = 0x200;
+PROVIDE(__stack_size = 0x200);
 
 PHDRS
 {
@@ -12,7 +12,7 @@ SECTIONS
     .text :
     {
         . = ALIGN(4);
-        KEEP(*(.header))
+		KEEP(*(.header))
         *(.text)
         *(.text*)
         . = ALIGN(4);
