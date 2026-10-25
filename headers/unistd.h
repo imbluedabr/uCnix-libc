@@ -1,4 +1,10 @@
-#pragma once
+#ifndef _UNISTD_H
+#define _UNISTD_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #include <stddef.h>
 #include "sys/types.h"
 #include <armv8-m/unistd.h>
@@ -39,4 +45,10 @@ uid_t getuid();
 uid_t geteuid();
 gid_t getgid();
 gid_t getegid();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif
 

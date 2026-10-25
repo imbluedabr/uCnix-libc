@@ -1,4 +1,10 @@
-#pragma once
+#ifndef _STRING_H
+#define _STRING_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #include <stdint.h>
 #include <stddef.h>
 
@@ -17,4 +23,10 @@ int strlcpy(char* dest, const char* src, uint32_t size);
 void memset(void* dest, uint8_t value, uint32_t size);
 
 void* memcpy(void* dest, const void* source, size_t size);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif
 

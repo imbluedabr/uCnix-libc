@@ -1,4 +1,5 @@
-#pragma once
+#ifndef _SVCALL_H
+#define _SVCALL_H
 
 #define SVCALL(n) __asm volatile( \
     "svc %[imm]\n" \
@@ -6,3 +7,5 @@
     : : [imm] "I" (n) \
 )
 
+
+#endif
