@@ -28,10 +28,10 @@ install_hdr:
 	mkdir -p $(HDR_INSTALL_DIR)
 	cp -r $(HDR) $(HDR_INSTALL_DIR)
 
-libc.a: install_hdr $(OBJS)
+libc.a: $(OBJS)
 	$(TOOLCHAIN)-ar -rv $@ $(OBJS)
 
-install: libc.a crt0.o
+install: install_hdr libc.a crt0.o
 	mkdir -p $(LIB_INSTALL_DIR)
 	cp libc.a $(LIB_INSTALL_DIR)
 	cp crt0.o $(LIB_INSTALL_DIR)
